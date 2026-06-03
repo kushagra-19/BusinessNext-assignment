@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# Project artifacts
+*.db
+*.sqlite
+*.sqlite3
+backend/ml/model.pkl
+backend/rm_copilot.db
+
+# Logs
+logs/
+*.log
+
+# Env / secrets
+.env
+.env.local
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Assignment source PDFs (not part of the deliverable repo)
+*.pdf
+
+# Internal docs — kept local, not shared on GitHub
+PLAN.md
+DOCUMENTATION.md
+demo-script.md
+
+# Claude Code local config / memory
+.claude/
