@@ -267,18 +267,7 @@ Set the verbosity with `LOG_LEVEL` in `.env`: `DEBUG` (everything, incl. low-lev
 
 ## 📁 Repository structure
 
-See [`PLAN.md`](./PLAN.md) §3 for the full tree. Top level:
-
 ```
 backend/   Flask API · agent (orchestrator, llm, tools) · services · models · db · ml · tests
 frontend/  React + TS + Vite + Tailwind (ChatPanel · AgentTrace · CustomerTable · MessageCard)
-PLAN.md    the implementation plan this repo follows
-demo-script.md   5–10 min video script (≥3 use cases + architecture trade-offs)
 ```
-
----
-
-## 🎬 Demo
-
-See [`demo-script.md`](./demo-script.md) for the scripted walkthrough of the primary use case plus
-next-best-offer, cross-sell, and a multi-turn context follow-up.
