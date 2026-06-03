@@ -271,3 +271,10 @@ Set the verbosity with `LOG_LEVEL` in `.env`: `DEBUG` (everything, incl. low-lev
 backend/   Flask API · agent (orchestrator, llm, tools) · services · models · db · ml · tests
 frontend/  React + TS + Vite + Tailwind (ChatPanel · AgentTrace · CustomerTable · MessageCard)
 ```
+
+---
+
+## 🎬 Demo
+
+A ~6-minute walkthrough — covering the primary use case, a multi-turn follow-up, next-best-offer,
+and the architecture trade-offs — is in [`Demo Video.mp4`](./Demo%20Video.mp4) at the repo root.
